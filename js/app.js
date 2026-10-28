@@ -772,7 +772,7 @@ const KNOWLEDGE_MAP_DATA = {
     description: 'Autonomous period scoring can make or break a match. Using localization libraries (like Road Runner or PedroPathing), PID control, and state machines allows your robot to execute complex pre-programmed tasks reliably regardless of field friction.',
     connections: ['programming', 'drivetrains', 'sensors', 'vision'],
     videos: ['6v7QgzRhOwA', 'HIBxntPlIus', 'QviWmKy0HFA'],
-    guides: ['autonomous-intro', 'encoders'],
+    guides: ['autonomous-intro', 'encoders', '5-ftc-programming-mistakes'],
     calculators: ['#encoder-distance'],
     docs: [{ title: 'Pedro Pathing Docs (Recommended)', url: 'https://pedropathing.com/' }, { title: 'Road Runner Docs', url: 'https://rr.brott.dev/docs/' }]
   },
