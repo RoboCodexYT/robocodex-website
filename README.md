@@ -84,7 +84,7 @@ after deploying, add the site in [Google Search Console](https://search.google.c
 
 ## who made it
 
-me, Jose Laurencio — FTC team captain, INSPIRE award national winner, and FTC Leadership Award winner. i run the RoboCodex channel on [YouTube](https://www.youtube.com/@RoboCodex) and [Instagram](https://www.instagram.com/robocodexyt). this site is the companion to the channel: everything i teach in videos, written down for people who'd rather read.
+me, Jose Laurencio — FTC team captain, INSPIRE award national winner, and FTC Leadership Award winner. i run the RoboCodex channel on [YouTube](https://www.youtube.com/@RoboCodex) and [Instagram](https://www.instagram.com/robocodex_/). this site is the companion to the channel: everything i teach in videos, written down for people who'd rather read.
 
 ## get in touch
 
