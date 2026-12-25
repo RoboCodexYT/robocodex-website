@@ -1,0 +1,173 @@
+/* workbench look: real parts, flat paper-white pages, square corners.
+   loads after modern.css and doctor.css and wins over both */
+:root {
+  --radius: 4px;
+  --radius-sm: 3px;
+  --shadow: none;
+  --shadow-hover: none;
+  --glow: transparent;
+  --grid-line: transparent;
+  --bg: #0F2234;
+  --bg-soft: #13293E;
+  --surface: #17304A;
+  --surface-strong: #1D3A57;
+  --surface-hover: #1D3A57;
+  --muted: #B4C4D4;
+  --border: #2B4965;
+  --border-strong: #8FB6DD;
+  --header-bg: #0F2234;
+}
+
+:root.light {
+  --bg: #FFFFFF;
+  --bg-soft: #EAF1F8;
+  --surface: #FFFFFF;
+  --surface-strong: #EAF1F8;
+  --surface-hover: #F5F9FC;
+  --text: #0F2A44;
+  --muted: #45596C;
+  --accent: #1E5A8C;
+  --border: #C9D7E4;
+  --border-strong: #1E5A8C;
+  --header-bg: #FFFFFF;
+}
+
+/* nothing floats, glows or fades in */
+[data-animate] { opacity: 1 !important; transform: none !important; }
+.hero-in, .hero-in-delay, main > .container > .section-title:first-child { animation: none !important; }
+.hero::before, .badge i, .eyebrow i, .doctor-promo-ecg { display: none; }
+.btn:hover, .button:hover, .pill-btn:hover,
+.feature-card:hover, .tool-card:hover, .start-card:hover, .guide-card:hover,
+.resource-card:hover, .calc-card:hover, .video-card:hover, .match-card:hover,
+.stat-box:hover, .doctor-promo:hover, .featured-card:hover { transform: none; box-shadow: none; }
+
+/* type */
+h1, h2, h3, h4 { text-wrap: balance; }
+h1 { font-size: clamp(2.6rem, 5.4vw, 4rem); line-height: 1; }
+h2 { font-size: clamp(2rem, 3.6vw, 2.7rem); line-height: 1.05; margin-top: 0; }
+.section { padding: 4.5rem 0; }
+.badge, .eyebrow { display: none; }
+#reader-difficulty.badge { display: inline-block; }
+.video-badge, .stat-box h3, .reader-toc-wrap strong, .lost-kicker { text-transform: none; letter-spacing: 0; }
+
+/* header */
+.site-header { -webkit-backdrop-filter: none; backdrop-filter: none; border-bottom: 1px solid var(--border); }
+.brand { text-transform: none; letter-spacing: 0; font-size: 1.5rem; }
+.brand:hover .brand-logo { transform: none; }
+.header-actions > .btn-primary { display: none; }
+
+/* controls: square, solid */
+.btn, .button, .pill-btn, .menu-toggle, #theme-toggle,
+.filter-btn, .chip, .tag, .video-badge, .count-pill { border-radius: 4px; }
+.btn-secondary, .button-secondary { border-color: var(--text); }
+.btn-primary:hover, .button-primary:hover { box-shadow: none; }
+.icon-tile { display: none; }
+.link-arrow i { display: none; }
+.link-arrow { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.card { box-shadow: none; }
+
+/* home */
+.home-top { background: var(--bg-soft); padding-top: 3.5rem; }
+.home-top-text { display: grid; grid-template-columns: 1.35fr 1fr; gap: 3rem; align-items: end; padding-bottom: 2.75rem; }
+.home-top h1 { margin: 0; font-weight: 800; font-size: clamp(3rem, 6.6vw, 5.2rem); line-height: .95; }
+.home-top p { margin: 0; font-size: 1.15rem; }
+.home-top .hero-actions { margin-top: 1.25rem; }
+.home-bench { width: 100%; height: auto; }
+
+.featured-card { display: grid; grid-template-columns: 1.5fr 1fr; gap: 2.5rem; align-items: center; overflow: visible; margin-top: 1.5rem; }
+.featured-thumb { border-radius: 4px; }
+.featured-card:hover .featured-thumb img { transform: none; }
+.featured-body { padding: 0; }
+.featured-body h3 { font-size: clamp(1.6rem, 2.8vw, 2.2rem); margin: 0 0 .75rem; }
+.featured-card:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.featured-body p { font-size: 1.05rem; margin: 0 0 1.5rem; }
+
+.home-fix { display: grid; grid-template-columns: 1fr 1.25fr; gap: 3.5rem; align-items: start; }
+.home-fix p { color: var(--muted); font-size: 1.08rem; margin: 0 0 1.5rem; }
+.plain-links { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--text); }
+.plain-links li { border-bottom: 1px solid var(--border); }
+.plain-links a { display: block; padding: .8rem 0; font: 600 1.4rem/1.2 var(--font-heading); }
+.plain-links a:hover, .plain-links a:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.numbered { counter-reset: n; }
+.numbered li { counter-increment: n; display: flex; gap: 1rem; align-items: baseline; }
+.numbered li::before { content: counter(n); font: 800 1.4rem/1 var(--font-heading); color: var(--accent); width: 1.2rem; }
+
+.tool-rows { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 1.5rem; }
+.tool-row img { width: 100%; height: auto; margin-bottom: .75rem; }
+.tool-row strong { display: block; font: 700 1.55rem/1.1 var(--font-heading); margin-bottom: .3rem; }
+.tool-row span { color: var(--muted); }
+.tool-row:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+.field-showcase .field-card { padding: 0; background: none; border: 0; }
+
+@media (max-width: 840px) {
+  .section { padding: 3.25rem 0; }
+  .home-top { padding-top: 2.25rem; }
+  .home-top-text, .home-fix, .featured-card { grid-template-columns: 1fr; gap: 1.5rem; }
+  .home-top-text { padding-bottom: 2rem; }
+  .tool-rows { grid-template-columns: 1fr 1fr; gap: 1.75rem 1.25rem; }
+}
+
+/* flatten the leftover pills and big round corners */
+.menu-toggle,
+.btn, .button, .pill-btn,
+.video-badge,
+.type-tab,
+.carousel-track,
+.sort-btn,
+.viz-editor select, .viz-editor textarea,
+#tuner-canvas,
+.inline-list span,
+.filter-bar input, .filter-bar select,
+.list-item,
+.status-pill,
+.bookmark-btn,
+input[type="number"],
+.result-box,
+.keyboard-instructions,
+.drawer-link-card,
+.drawer-video-card,
+.prose pre, .guide-modal-body pre,
+.stats-gate-form input,
+.doc-search,
+.doc-search-results,
+.doc-search-results li,
+.doc-popular a,
+.doc-monitor,
+.doc-area,
+.doc-symptom-icon,
+.dx-help p,
+.dx-answer,
+.dx-item,
+.dx-more,
+.dx-chip,
+.rx-chip,
+.rx-steps label, .checkup-group label,
+.rx-code,
+.rx-sources a {
+  border-radius: 4px;
+}
+
+/* robot doctor: no hospital screen, no grid */
+.doc-hero::before, .doc-monitor, .rx-pulse, .dx-question::before { display: none; }
+.doc-hero { background: var(--bg-soft); }
+.doc-hero-grid { grid-template-columns: 1fr; }
+.doc-hero-copy { position: relative; }
+.doc-hero-copy h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); }
+.doc-search, .doc-popular a { box-shadow: none; }
+.doc-search-results { box-shadow: 0 8px 20px rgba(15, 42, 68, .16); }
+.doc-symptom-area, .dx-step, .dx-tag, .dx-history-label, .rx-verdict-label, .rx-rank, .rx-chip,
+.rx-body h4, .fix-cause h4, .address-count { text-transform: none; letter-spacing: 0; font-family: var(--font-body); }
+.dx-item .dx-bar span, .rx-meter-bar span, .fix-cta-icon { background: var(--btn-bg) !important; }
+.type-tab i, .doc-tabs i, .doc-area i { display: none; }
+
+/* videos: keep the labels off the thumbnails */
+.video-thumb .video-badge { display: none; }
+
+/* about */
+.about-page { display: grid; grid-template-columns: 1fr 1.7fr; gap: 3.5rem; align-items: start; }
+.about-page h1 { margin: 0; }
+.about-page img { width: 100%; height: auto; margin-top: 1.5rem; }
+.about-page p { font-size: 1.15rem; margin: 0 0 1.25rem; max-width: 38rem; }
+.about-page h2 { margin: 2.5rem 0 1rem; }
+.about-page p a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 840px) { .about-page { grid-template-columns: 1fr; gap: 1.5rem; } .about-page img { max-width: 260px; } }

@@ -53,7 +53,7 @@ function isBookmarked(type, id) {
 
 function getTheme() {
   const stored = localStorage.getItem(STORAGE_KEYS.theme);
-  return stored === 'light' ? 'light' : 'dark';
+  return stored === 'dark' ? 'dark' : 'light';
 }
 
 function applyTheme(theme) {
@@ -339,15 +339,14 @@ function renderFeaturedVideo() {
   // first paragraph only, the rest of a YouTube description is usually links and plugs
   const summary = (video.description || '').split(/\n\s*\n/)[0].replace(/\s+/g, ' ').trim();
   target.innerHTML = `
-    <a class="card featured-card" href="${youtubeUrl(video)}" target="_blank" rel="noopener noreferrer">
+    <a class="featured-card" href="${youtubeUrl(video)}" target="_blank" rel="noopener noreferrer">
       <div class="featured-thumb">
-        <img src="https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg" alt="">
-        <span class="play-badge"><i class="fa-solid fa-play"></i></span>
+        <img src="https://img.youtube.com/vi/${video.youtubeId}/maxresdefault.jpg" alt="">
       </div>
       <div class="featured-body">
-        <span class="eyebrow">Latest video · ${escapeHtml(video.category)}</span>
         <h3>${escapeHtml(title)}</h3>
         ${summary ? `<p>${escapeHtml(summary)}</p>` : ''}
+        <span class="btn btn-primary">Watch on YouTube</span>
       </div>
     </a>
   `;
