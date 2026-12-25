@@ -14,6 +14,7 @@ export function decodeEntities(value) {
 }
 
 const CATEGORY_RULES = [
+  ['FTC Basics', /(portfolio|judges|judging)/i],
   ['Interviews', /(interview|co-?founder|podcast|q&a|shares advice)/i],
   ['FIRST News', /(lego|\bfll\b|firstlegoleague|partnership|first's vision|mission \d|map reveal|followers)/i],
   ['Programming', /(cod(e|ing)|program|pathing|pedro|roadrunner|autonomous|sensor|simulator|\bpid\b|odometry|vision|limelight)/i],

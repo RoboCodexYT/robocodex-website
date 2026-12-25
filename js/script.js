@@ -205,23 +205,10 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             if (isValid) {
-                // Submit the form (Formspree)
-                const form = e.target;
-                const formData = new FormData(form);
-                const response = await fetch(form.action, {
-                    method: form.method,
-                    body: formData,
-                    headers: {
-                        'Accept': 'application/json'
-                    }
-                });
-
-                if (response.ok) {
-                    document.getElementById('success-message').style.display = 'block';
-                    form.reset(); // Clear the form
-                } else {
-                    alert('Oops! There was a problem submitting your form.');
-                }
+                // no form backend, so hand the message to their email app instead
+                const body = `${messageInput.value.trim()}\n\n${nameInput.value.trim()}\n${emailInput.value.trim()}`;
+                window.location.href = `mailto:robocode98@gmail.com?subject=${encodeURIComponent(subjectInput.value.trim())}&body=${encodeURIComponent(body)}`;
+                document.getElementById('success-message').style.display = 'block';
             }
         });
     }

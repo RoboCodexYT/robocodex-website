@@ -211,6 +211,8 @@ function footerHtml(prefix) {
         <a href="${prefix}resources.html">Resources</a>
         <a href="${prefix}content.html">Videos</a>
         <a href="${YOUTUBE}" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.instagram.com/robocodex_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://discord.gg/5HTHMFzUGp" target="_blank" rel="noopener noreferrer">Discord</a>
       </div>
     </div>
   </footer>`;
