@@ -33,7 +33,7 @@ a few interactive tools live in their own pages — no backend, all client-side.
 
 ## the little things that work
 
-- dark mode by default (League Spartan, RoboCodex blues), light mode toggle that remembers your choice
+- dark mode by default (Barlow Condensed and Barlow, RoboCodex blues), light mode toggle that remembers your choice
 - cards and sections rise in as you scroll, staggered per row, the field robot starts driving when it comes into view — and the whole thing stands down if you prefer reduced motion
 - everything reads fine on a phone (the nav folds into a menu button, grids reflow)
 - videos, resources, and guides are all bookmarkable without signing in
