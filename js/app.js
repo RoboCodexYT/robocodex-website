@@ -53,7 +53,7 @@ function isBookmarked(type, id) {
 
 function getTheme() {
   const stored = localStorage.getItem(STORAGE_KEYS.theme);
-  return stored === 'dark' ? 'dark' : 'light';
+  return stored === 'light' ? 'light' : 'dark';
 }
 
 function applyTheme(theme) {

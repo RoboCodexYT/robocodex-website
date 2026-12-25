@@ -1,4 +1,4 @@
-const CACHE = 'robocodex-v14';
+const CACHE = 'robocodex-v15';
 const PRECACHE = [
   './',
   './index.html',
