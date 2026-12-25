@@ -1,4 +1,4 @@
-const CACHE = 'robocodex-v11';
+const CACHE = 'robocodex-v12';
 const PRECACHE = [
   './',
   './index.html',
@@ -12,6 +12,7 @@ const PRECACHE = [
   './js/tts.js',
   './js/scroll-anim.js',
   './js/site-ui.js',
+  './js/spin.js',
   './js/doctor.js',
   './js/doctor-data.js',
   './js/doctor-engine.js',

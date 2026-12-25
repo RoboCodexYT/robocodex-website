@@ -74,10 +74,9 @@
           </div>
         </div>
       </div>
-      <picture>
-        <source media="(max-width: 700px)" srcset="images/parts/bench-phone.webp">
-        <img class="home-bench" src="images/parts/bench.webp" width="2400" height="560" alt="FTC parts laid out on a workbench: mecanum wheels, motors, a Control Hub, servos, U-channel, a battery and hex keys">
-      </picture>
+      <div class="spin home-layout" data-part="layout" data-frames="36" data-per="6" data-cols="2" data-mode="once">
+        <img src="images/spin/layout.webp" width="1600" height="768" alt="FTC robot parts laid out in rows: channel, motors, servos, gears, mecanum wheels, a shooter turret and a battery">
+      </div>
     </section>
 
     <section class="section">
@@ -87,7 +86,41 @@
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section section-alt" id="robots">
+      <div class="container">
+        <h2>Look around real FTC robots</h2>
+        <p class="bots-note">Drag one to turn it. They're all shown at the same scale.</p>
+        <div class="bots">
+          <figure class="bot">
+            <div class="spin" data-part="cypher" data-frames="36" data-per="12" data-cols="4" data-drag>
+              <img src="images/spin/cypher.webp" width="560" height="500" alt="3D model of Cypher, an FTC robot" loading="lazy">
+            </div>
+            <figcaption><strong>Cypher</strong><span>23511 Seattle Solvers</span><span>DECODE</span><a href="https://roboftc.github.io/robots/cypher.html" target="_blank" rel="noopener">See the CAD</a></figcaption>
+          </figure>
+          <figure class="bot">
+            <div class="spin" data-part="riptide" data-frames="36" data-per="6" data-cols="2" data-drag>
+              <img src="images/spin/riptide.webp" width="560" height="980" alt="3D model of Riptide, an FTC robot" loading="lazy">
+            </div>
+            <figcaption><strong>Riptide</strong><span>23511 Seattle Solvers</span><span>Into the Deep</span><a href="https://roboftc.github.io/robots/riptide.html" target="_blank" rel="noopener">See the CAD</a></figcaption>
+          </figure>
+          <figure class="bot">
+            <div class="spin" data-part="knockout" data-frames="36" data-per="12" data-cols="4" data-drag>
+              <img src="images/spin/knockout.webp" width="560" height="500" alt="3D model of Knock Out v4, an FTC robot" loading="lazy">
+            </div>
+            <figcaption><strong>Knock Out v4</strong><span>11285 Patent Pending</span><span>Into the Deep</span><a href="https://roboftc.github.io/robots/knockout.html" target="_blank" rel="noopener">See the CAD</a></figcaption>
+          </figure>
+          <figure class="bot">
+            <div class="spin" data-part="offset" data-frames="36" data-per="12" data-cols="4" data-drag>
+              <img src="images/spin/offset.webp" width="560" height="500" alt="3D model of Offset robot, an FTC robot" loading="lazy">
+            </div>
+            <figcaption><strong>Offset robot</strong><span>Offset Robotics</span><span>BIOBUZZ</span><a href="https://offsetrobotics.com/?ref=2064&amp;campaign=robocode" target="_blank" rel="sponsored noopener">See Offset Robotics</a></figcaption>
+          </figure>
+        </div>
+        <p class="bots-note">The team robots are shared on <a href="https://roboftc.github.io/" target="_blank" rel="noopener">RoboFTC</a>. Offset Robotics sponsors RoboCodex, and I earn a commission if you buy through the Offset link.</p>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="container home-fix">
         <div>
           <h2>What's your robot doing?</h2>
@@ -105,7 +138,7 @@
       </div>
     </section>
 
-    <section class="section" id="toolkit">
+    <section class="section section-alt" id="toolkit">
       <div class="container">
         <h2>Check the math before you build</h2>
         <div class="tool-rows">
@@ -115,7 +148,7 @@
             <span>How many ticks to drive 24 inches, or any distance</span>
           </a>
           <a class="tool-row" href="calculators.html#drivetrain-speed">
-            <img src="images/parts/wheel.webp" alt="" width="480" height="390" loading="lazy">
+            <div class="spin" data-part="wheel" data-frames="48"><img src="images/spin/wheel.webp" alt="" width="560" height="440" loading="lazy"></div>
             <strong>Drivetrain speed</strong>
             <span>Top speed from your motor, gearing and wheel size</span>
           </a>
@@ -125,15 +158,15 @@
             <span>Output speed and torque, for one stage or several</span>
           </a>
           <a class="tool-row" href="tuner.html">
-            <img src="images/parts/hub.webp" alt="" width="480" height="390" loading="lazy">
+            <div class="spin" data-part="flywheel" data-frames="36"><img src="images/spin/flywheel.webp" alt="" width="560" height="440" loading="lazy"></div>
             <strong>PID tuner</strong>
-            <span>Try gains on a simulated motor before the real one</span>
+            <span>Try gains on a simulated motor before the real flywheel</span>
           </a>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section">
       <div class="container field-showcase">
         <div class="field-card"><div class="ftc-field" aria-hidden="true"></div></div>
         <div class="field-copy">
@@ -146,7 +179,7 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-alt">
       <div class="container home-fix">
         <div>
           <h2>First season?</h2>
@@ -189,6 +222,7 @@
 
   <script src="js/scroll-anim.js" defer></script>
 
+  <script src="js/spin.js" defer></script>
   <script src="js/site-ui.js" defer></script>
   <script src="js/pwa.js" defer></script>
 </body>
